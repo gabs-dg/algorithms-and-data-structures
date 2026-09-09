@@ -13,4 +13,4 @@ const findLargestNumberinArray = (nums: number[]): number =>
        return largest;
 }
 
-console.log(findLargestNumberinArray([2, 5, 4, 10, 300, 2, 20, 4])) 
+export default findLargestNumberinArray

@@ -20,4 +20,4 @@ const searchIndex = (nums: number[], target: number): number =>
    return left
 }
 
-console.log(searchIndex([1,2,3,5,6], 2));
+export default searchIndex

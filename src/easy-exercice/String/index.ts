@@ -10,4 +10,4 @@ const wordLength = (str: string): number =>
    return length
 }
 
-console.log(wordLength("Eu sou um programador em evolução"))
+export default wordLength
