@@ -1,2 +1,10 @@
-import { compareCaracters, findLargestNumberinArray, plusOne, searchIndex, wordLength } from "./easy-exercice/exportAllFiles";
-console.log(compareCaracters("teste", "tetse"));
+import {
+  compareCaracters,
+  findLargestNumberinArray,
+  plusOne,
+  searchIndex,
+  wordLength,
+  sqrt,
+} from "./easy-exercice/exportAllFiles";
+
+console.log(sqrt(12));
