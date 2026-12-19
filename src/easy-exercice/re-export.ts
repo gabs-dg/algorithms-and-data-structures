@@ -4,3 +4,4 @@ export { default as compareCaracters } from "./Find-The-Index";
 export { default as plusOne } from "./PlusOne";
 export { default as wordLength } from "./String";
 export { default as sqrt } from "./Square-root";
+export { default as removeDuplicates } from "./RemoveDuplicates"
