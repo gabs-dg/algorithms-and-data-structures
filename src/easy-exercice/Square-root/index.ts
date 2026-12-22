@@ -1,4 +1,4 @@
-const sqrt = (x: number): number => {
+const sqrtComplex = (x: number): number => {
   const factoring: number[] = [2, 3, 5, 7, 11];
   const divisible: number[] = [];
 
@@ -42,4 +42,4 @@ const sqrt = (x: number): number => {
   return outside * root;
 };
 
-export default sqrt;
+export default sqrtComplex;

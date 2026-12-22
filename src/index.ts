@@ -4,9 +4,10 @@ import {
   plusOne,
   searchIndex,
   wordLength,
-  sqrt,
+  sqrtComplex,
+  sqrtSimple,
   removeDuplicates
 } from "./easy-exercice/exportAllFiles";
 
 //console.log(sqrt(12));
-console.log(removeDuplicates([1, 1, 2]))
+console.log(sqrtSimple(4))
